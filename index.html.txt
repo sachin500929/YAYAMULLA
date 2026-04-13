@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FATIMA YOUTH FEDERATION</title>
+    <style>
+        body {
+            background: #0f172a;
+            color: #00ffcc;
+            font-family: Consolas, monospace;
+            text-align: center;
+            padding-top: 100px;
+        }
+        .box {
+            border: 2px solid #00ffcc;
+            padding: 30px;
+            display: inline-block;
+            border-radius: 10px;
+            background: #020617;
+        }
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            font-size: 16px;
+            background: #00ffcc;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background: #00ccaa;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>FATIMA YOUTH FEDERATION OF YAYAMULLA</h2>
+    <p>Starting the app...</p>
+    <hr>
+
+    <p id="status">Checking environment...</p>
+
+    <button onclick="startApp()">Start Server</button>
+</div>
+
+<script>
+function startApp() {
+    document.getElementById("status").innerHTML = 
+        "Server starting at: http://127.0.0.1:5000 <br> Press Ctrl+C to stop.";
+
+    // Try opening your local server
+    window.open("http://127.0.0.1:5000", "_blank");
+}
+</script>
+
+</body>
+</html>
